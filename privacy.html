@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Sarathi: Tatkal Autofill for Train Booking</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #0f172a;
+      background: #f8fafc;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 28px 32px;
+    }
+    h1 { font-size: 24px; margin-top: 0; }
+    h2 { font-size: 17px; margin-top: 24px; }
+    .meta { font-size: 13px; color: #64748b; margin-bottom: 20px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Privacy Policy</h1>
+    <p class="meta"><strong>Extension:</strong> Sarathi – Tatkal Autofill for Train Booking<br />
+    <strong>Last Updated:</strong> December 25, 2026</p>
+
+    <p>Sarathi ("we", "our", or "the extension") is built with a local-first, privacy-focused architecture. This policy explains how the extension handles information.</p>
+
+    <h2>1. Data Stored Locally on Your Device</h2>
+    <p>All passenger profiles (names, ages, genders, berth/food preferences), mobile contact numbers, alternate train plans, and readiness checklist states are stored <strong>exclusively on your device</strong> using Chrome's local storage (<code>chrome.storage.local</code>) with client-side <strong>AES-GCM encryption</strong>.</p>
+    <ul>
+      <li>We do <strong>not</strong> collect, transmit, store, or sell any passenger details or personal data to any external server.</li>
+      <li>We do <strong>not</strong> store IRCTC passwords, OTPs, CAPTCHA inputs, or credit/debit card/UPI credentials.</li>
+    </ul>
+
+    <h2>2. External Network Requests</h2>
+    <p>The extension makes only one external read-only request: periodically fetching a public JSON configuration file (<code>selectors.json</code>) from GitHub to keep form-field selectors up to date when the IRCTC web layout changes. No user data or identifiers are sent with this request.</p>
+
+    <h2>3. Chrome Permissions Used</h2>
+    <ul>
+      <li><strong>storage:</strong> Saves your encrypted passenger profiles, alternate train plans, and preferences locally.</li>
+      <li><strong>activeTab &amp; scripting:</strong> Fills IRCTC train search and passenger form fields strictly when you click the autofill buttons.</li>
+      <li><strong>alarms &amp; notifications:</strong> Schedules optional 10-minute Tatkal window reminders and periodic selector-registry updates.</li>
+      <li><strong>Host permission (<code>*://*.irctc.co.in/*</code>):</strong> Limits extension access strictly to IRCTC pages.</li>
+    </ul>
+
+    <h2>4. Human-in-the-Loop Compliance</h2>
+    <p>The extension never auto-submits bookings, bypasses CAPTCHAs, or handles payments. Users review all filled details, solve CAPTCHAs, and complete payments manually.</p>
+
+    <h2>5. Contact</h2>
+    <p>If you have questions about this privacy policy, please open an issue on the extension's GitHub repository or contact the developer via the Chrome Web Store support tab.</p>
+  </div>
+</body>
+</html>
