@@ -1,0 +1,67 @@
+{
+  "version": "2026.12.1",
+  "fields": {
+    "passenger_name": {
+      "primary": "p-autocomplete input[placeholder*='Name']",
+      "fallbacks": [
+        "input[formcontrolname='passengerName']",
+        "input[aria-label*='Name']",
+        "input[placeholder*='Passenger Name']"
+      ],
+      "semantic": {
+        "labels": ["passenger name", "full name", "name"],
+        "tag": "input",
+        "type": "text"
+      }
+    },
+    "passenger_age": {
+      "primary": "input[formcontrolname='passengerAge']",
+      "fallbacks": [
+        "input[placeholder*='Age']",
+        "input[aria-label*='Age']"
+      ],
+      "semantic": {
+        "labels": ["age"],
+        "tag": "input",
+        "type": "number",
+        "maxLength": 3
+      }
+    },
+    "passenger_gender": {
+      "primary": "select[formcontrolname='passengerGender']",
+      "fallbacks": [
+        "select[aria-label*='Gender']"
+      ],
+      "semantic": {
+        "labels": ["gender", "sex"],
+        "tag": "select",
+        "optionHints": ["male", "female", "transgender"]
+      }
+    },
+    "berth_preference": {
+      "primary": "select[formcontrolname='passengerBerthChoice']",
+      "fallbacks": [
+        "select[aria-label*='Berth']",
+        "select[aria-label*='Preference']"
+      ],
+      "semantic": {
+        "labels": ["berth", "preference", "choice"],
+        "tag": "select",
+        "optionHints": ["lower", "middle", "upper", "side lower", "side upper"]
+      }
+    },
+    "mobile_number": {
+      "primary": "input[formcontrolname='mobileNumber']",
+      "fallbacks": [
+        "input[placeholder*='Mobile']",
+        "input[aria-label*='Mobile']"
+      ],
+      "semantic": {
+        "labels": ["mobile", "phone", "contact"],
+        "tag": "input",
+        "type": "tel",
+        "maxLength": 10
+      }
+    }
+  }
+}
